@@ -50,11 +50,15 @@
 ---
 
 <h2 align="left">📞 Contact Me</h2>
-
 <div align="left">
   <a href="https://www.linkedin.com/in/mohamed-aziz-ben-slima" target="_blank" style="text-decoration:none;">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="30" />
     <b> LinkedIn</b>
+  </a>
+  <br><br>
+  <a href="https://mohamedaziz-benslima-website.vercel.app" target="_blank" style="text-decoration:none;">
+    <img src="https://cdn-icons-png.flaticon.com/512/1006/1006771.png" height="28" style="vertical-align:middle;" />
+    <b> Portfolio</b>
   </a>
   <br><br>
   <img src="https://cdn-icons-png.flaticon.com/512/597/597177.png" height="28" style="vertical-align:middle;" />
